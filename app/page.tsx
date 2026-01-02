@@ -10,8 +10,7 @@ export default function Home() {
           Vermilion Dynamics
         </h1>
         <p className="max-w-xl text-base leading-relaxed text-[#3f3a35] sm:text-lg">
-          We build systems that make the world a safer place. The next
-          generation of safety infrastructure is in motion.
+          The next generation of personal safety is in motion.
         </p>
         <div className="mt-2 h-px w-20 bg-[#c8b8a8]" />
         <p className="text-sm text-[#6d6257]">
